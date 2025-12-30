@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run Extension (Proposed API)",
+      "type": "extensionHost",
+      "request": "launch",
+      "runtimeArgs": [
+        "--enable-proposed-api=kei.terminal-screenshot"
+      ]
+    }
+  ]
+}

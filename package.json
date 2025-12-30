@@ -1,0 +1,56 @@
+{
+  "name": "terminal-screenshot",
+  "displayName": "Terminal Screenshot",
+  "publisher": "kei",
+  "version": "0.0.1",
+
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+
+  "enabledApiProposals": [
+    "terminalDataWriteEvent"
+  ],
+
+  "activationEvents": [
+    "onCommand:terminal-screenshot.save"
+  ],
+
+  "main": "./extension.js",
+
+  "categories": ["Other"],
+
+  "contributes": {
+    "commands": [
+      {
+        "command": "terminal-screenshot.save",
+        "title": "Save Terminal as PNG"
+      }
+    ],
+    "menus": {
+      "terminal/context": [
+        {
+          "command": "terminal-screenshot.save",
+          "group": "navigation"
+        }
+      ],
+      "terminal/title/context": [
+        {
+          "command": "terminal-screenshot.save",
+          "group": "navigation"
+        }
+      ],
+      "view/title": [
+        {
+          "command": "terminal-screenshot.save",
+          "when": "view == terminal",
+          "group": "navigation",
+          "icon": {
+            "light": "./media/icon.svg",
+            "dark": "./media/icon.svg"
+          }
+        }
+      ]
+    }
+  }
+}
